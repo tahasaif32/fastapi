@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+openai-agents-python
+pydantic
+python-dotenv
+hypercorn
